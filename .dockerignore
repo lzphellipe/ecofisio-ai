@@ -1,0 +1,15 @@
+# Mantém o contexto de build enxuto. ATENÇÃO: data/processed/ NÃO é ignorado de propósito —
+# é onde o índice da literatura precisa estar para a API subir (ver docs/deploy-azure.md).
+.git
+.venv
+**/__pycache__
+**/*.pyc
+build/
+web/node_modules
+web/dist
+data/raw
+data/sft
+outputs
+runs
+ecofisio-dados
+*.log
